@@ -1,9 +1,7 @@
-![GSOC](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdJRZKLsLR89guwbmX3HUEW0NjHHAunsqxSxJRmBiEKVfyFjod9leXiRoqha2qX_npVgARW9ruTFmGDuGHOLBUgZqGkHPXLAEUDrlajZGgBwTRPUC6Tnl32DZ20gN3FxY3or415RwR89Sztx1n5Pl6WC3vYy7slN6xmexpm-BTPTxsK5Btsuq0pVcYk1k/s1600/GSoC%20Banner.png)
-
 # Projects
-- 📚 [Develop an efficient pipeline for indexing and retrieval of text-based documents | Medium: 175h](https://github.com/0ssamaak0/CLIPPyX/wiki/GSoC-2025/_edit#develop-an-efficient-pipeline-for-indexing-and-retrieval-of-text-based-documents)
-- 🎬 [Multimodal Search and Retrieval for Video and Audio Content | Hard: 175h](https://github.com/0ssamaak0/CLIPPyX/wiki/GSoC-2025/_edit#multimodal-search-and-retrieval-for-video-and-audio-content)
-- 🍎 [Optimize CLIPPyX on Apple Silicon Devices | Easy: 90h](https://github.com/0ssamaak0/CLIPPyX/wiki/GSoC-2025/_edit#optimize-clippyx-on-apple-silicon-devices)
+- 📚 [Develop an efficient pipeline for indexing and retrieval of text-based documents](https://github.com/0ssamaak0/CLIPPyX/wiki/GSoC-2025/_edit#develop-an-efficient-pipeline-for-indexing-and-retrieval-of-text-based-documents)
+- 🎬 [Multimodal Search and Retrieval for Video and Audio Content](https://github.com/0ssamaak0/CLIPPyX/wiki/GSoC-2025/_edit#multimodal-search-and-retrieval-for-video-and-audio-content)
+- 🍎 [Optimize CLIPPyX on Apple Silicon Devices](https://github.com/0ssamaak0/CLIPPyX/wiki/GSoC-2025/_edit#optimize-clippyx-on-apple-silicon-devices)
 
 ## Develop an efficient pipeline for indexing and retrieval of text-based documents.
 
@@ -32,16 +30,6 @@ CLIPPyX indexes vector embeddings of images on a user’s system, enabling natur
 - [ColPali: Efficient Document Retrieval with Vision Language Models](https://github.com/illuin-tech/colpali)
 - [Multimodal Retrieval-Augmented Generation (RAG) with Document Retrieval (ColPali) and Vision Language Models (VLMs)](https://huggingface.co/learn/cookbook/multimodal_rag_using_document_retrieval_and_vlms) ⁠
 - [LaTeX-OCR](https://github.com/lukas-blecher/LaTeX-OCR)
-
-### Possible Mentors:
-- Yousef Rashad
-- Abdelrahman Ashraf
-
-### Project difficulty 
-Medium
-
-### Estimated Duration:
-Medium: 175 hours
 
 ## Multimodal Search and Retrieval for Video and Audio Content
 
@@ -87,17 +75,8 @@ CLIPPyX already enables lightweight image-based retrieval using vector embedding
 - [LaTeX-OCR](https://github.com/lukas-blecher/LaTeX-OCR)
 - [Contrastive Language-Audio Pretraining (CLAP)](https://arxiv.org/abs/2211.06687)
 
-### Possible Mentors:
-- Usama Ahmed
-- Amin Mohamed
 
-### Project difficulty
-Hard
-
-### Estimated Duration:
-Medium: 175 hours
-
-## Optimize CLIPPyX on Apple Silicon Devices
+## Optimize CLIPPyX on Apple Silicon Devices (Ongoing)
 
 ### Project Description
 CLIPPyX is using PyTorch for many upcoming and existing functionalities like CLIP and OCR and supports many alternatives for text embedding models like Huggingface transformers and Ollama. This ensures that the library is flexible and can be used in various environments. The goal of this project to optimize CLIPPyX for Apple Silicon devices, which are becoming increasingly popular due to their performance and efficiency. We need to explore the possible optimizations that can be done to each stage of the pipeline to make it more efficient on Apple Silicon devices. And package CLIPPyX in a way that it can be easily installed.
@@ -120,25 +99,3 @@ CLIPPyX is using PyTorch for many upcoming and existing functionalities like CLI
 - [Core ML Tools](https://github.com/apple/coremltools)
 - [MLX](https://github.com/ml-explore/mlx)
 - [MobileCLIP CoreML Models](https://huggingface.co/fguzman82/MobileCLIP)
-
-### Possible Mentors:
-- Usama Ahmed
-
-## Project difficulty
-Easy
-
-### Estimated Duration:
-Small: 90 hours
-
-# For Contributors
-- Use the proivded resources as a starting point to understand the concepts and tools required for this project. They are not meant to be used as a direct or only reference. You are very encouraged to find more resources and references to complete this project.
-- Contact us! our mentors are waiting to provide any help you need to get started with the project and write your proposal.
-- Explore the codebase of CLIPPyX to understand the existing functionalities and how you can extend them to support the new features.
-- Contribute! You can start by even fixing typos in the documentation.
-- Join our [Discord Server](https://discord.gg/pwEJTrcD) to chat with the community and mentors.
-
-# Our Mentors
-- [Usama Ahmed](0ssamaak0@gmail.com)
-- [Abdelrahman Ashraf](abdoashraff185@gmail.com)
-- [Amin Mohamed](aminmoe710@gmail.com)
-- [Yousef Rashad](yousefmrashad0@gmail.com)
